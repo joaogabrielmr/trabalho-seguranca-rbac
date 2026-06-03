@@ -1,0 +1,22 @@
+[
+  {
+    "email": "joaogabrielmourarosa50@gmail.com",
+    "nome": "João Gabriel",
+    "role": "admin"
+  },
+  {
+    "email": "antoniobiscoto@gmail.com",
+    "nome": "Amigo",
+    "role": "user"
+  },
+  {
+    "email": "micheloliveira@gmail.com",
+    "nome": "Amigo",
+    "role": "user"
+  },
+  {
+    "email": "negomasculo@gmail.com",
+    "nome": "Teste",
+    "role": "user"
+  }
+]

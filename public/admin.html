@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Admin - SIS RBAC</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="security-card" style="border-top-color: #28a745; /* Verde Admin */">
+        <div class="projeto-header">SIS RBAC</div>
+        <div class="area-label" style="background-color: #28a745;">Papel: Administrador</div>
+        <h1>Painel de Controle</h1>
+        <h4>Você acessou o Painel de Administração.</h4>
+        <p>Apenas e-mails configurados como 'admin' no arquivo JSON do servidor podem ver esta página.</p>
+        
+        <button class="btn btn-danger" onclick="fazerLogout()">Encerrar Sessão (Logout)</button>
+    </div>
+</body>
+</html>
